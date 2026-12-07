@@ -53,6 +53,26 @@ I started my journey through App Academy (Full Stack Software Engineer Course), 
 [youtube-url]: https://www.youtube.com/@leetwh
 [wasiq-url]: https://www.wasiq.org
 
+
+# Hi, I'm Wasiq 👋
+
+Full stack software engineer with 4 years of experience building web and iOS apps. I've shipped production features in fintech at Capital Rx and lead engineering at OKB Hope Foundation, a nonprofit building telehealth tools.
+
+🌐 **Portfolio:** [wasiq.org](https://www.wasiq.org) · 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE) · 📫 **Email:** your@email.com
+
+## 🚀 Featured work
+- **[OKB Telewellness](https://github.com/FatalBanana1/okb_telewellness)**: live telehealth platform for OKB Hope Foundation
+- **Swift iOS app**: native app with 9 shipped features
+- **[Portfolio](https://www.wasiq.org)**: more projects and live demos
+
+## 🛠️ Tech stack
+**Languages:** JavaScript · TypeScript · Python · Swift · SQL
+**Frontend:** React · Redux · React Native · HTML · CSS
+**Backend:** Node.js · Express · Flask · PostgreSQL
+**Cloud & tools:** AWS · Git · Docker
+
+
+
 <!--
 **FatalBanana1/FatalBanana1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
