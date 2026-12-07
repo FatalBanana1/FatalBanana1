@@ -1,8 +1,8 @@
 # Hi, I'm Wasiq 👋
 
-Full stack software engineer with 4 years of experience building web and iOS apps. I've shipped production features in fintech at Capital Rx and lead engineering at OKB Hope Foundation, a nonprofit building telehealth tools.
+Full stack software engineer with 4 years of experience in health tech. At Capital Rx (now Judi Health), I built features for an enterprise pharmacy benefits platform serving millions of members, using Python, React and PostgreSQL on AWS. I also lead engineering at OKB Hope Foundation, a nonprofit building telehealth tools.
 
-🌐 **Portfolio:** [wasiq.org](https://www.wasiq.org) · 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE) · 📫 **Email:** wasiqswe@email.com
+🌐 **Portfolio:** [wasiq.org](https://www.wasiq.org) · 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE) · 📫 **Email:** your@email.com
 
 ## 🚀 Featured work
 - **[OKB Telewellness](https://github.com/FatalBanana1/okb_telewellness)**: live telehealth platform for OKB Hope Foundation
@@ -10,10 +10,10 @@ Full stack software engineer with 4 years of experience building web and iOS app
 - **[Portfolio](https://www.wasiq.org)**: more projects and live demos
 
 ## 🛠️ Tech stack
-**Languages:** JavaScript · TypeScript · Python · Swift · SQL
+**Languages:** Python · TypeScript · JavaScript · Swift · SQL
 **Frontend:** React · Redux · React Native · HTML · CSS
-**Backend:** Node.js · Express · Flask · PostgreSQL
-**Cloud & tools:** AWS · Git · Docker
+**Backend:** Flask · SQLAlchemy · Node.js · Express · PostgreSQL
+**Cloud & tools:** AWS · Git · Agile/Scrum
 
 
 
