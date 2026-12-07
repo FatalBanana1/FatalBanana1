@@ -1,11 +1,11 @@
 # Hi, I'm Wasiq 👋
 
-Full stack software engineer with 4 years of experience in health tech. At Capital Rx (now Judi Health), I built features for an enterprise pharmacy benefits platform serving millions of members, using Python, React and PostgreSQL on AWS. I also lead engineering at OKB Hope Foundation, a nonprofit building telehealth tools.
+Full stack software engineer with 4 years of experience in health tech. At Capital Rx (now Judi Health), I built features for an enterprise pharmacy benefits platform serving millions of members, using Python, React and PostgreSQL on AWS. I was also lead software engineer at OKB Hope Foundation, where I built the nonprofit's web platform for its mobile health outreach in rural Ghana.
 
 🌐 **Portfolio:** [wasiq.org](https://www.wasiq.org) · 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE) · 📫 **Email:** your@email.com
 
 ## 🚀 Featured work
-- **[OKB Telewellness](https://github.com/FatalBanana1/okb_telewellness)**: live telehealth platform for OKB Hope Foundation
+- **[OKB Hope Foundation](https://okbfoundation.org)**: live site for a nonprofit running health screenings and education in rural Ghana. Patients book screening and seminar appointments online, and visitors can volunteer, donate and see the org's impact.
 - **Swift iOS app**: native app with 9 shipped features
 - **[Portfolio](https://www.wasiq.org)**: more projects and live demos
 
