@@ -2,7 +2,7 @@
 
 Full stack software engineer with 4 years of experience building web and iOS apps. I've shipped production features in fintech at Capital Rx and lead engineering at OKB Hope Foundation, a nonprofit building telehealth tools.
 
-🌐 **Portfolio:** [wasiq.org](https://www.wasiq.org) · 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE) · 📫 **Email:** your@email.com
+🌐 **Portfolio:** [wasiq.org](https://www.wasiq.org) · 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE) · 📫 **Email:** wasiqswe@email.com
 
 ## 🚀 Featured work
 - **[OKB Telewellness](https://github.com/FatalBanana1/okb_telewellness)**: live telehealth platform for OKB Hope Foundation
