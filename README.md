@@ -6,7 +6,7 @@ Full stack software engineer with 4 years of experience in health tech. At Capit
 
 ## 🚀 Featured work
 - **[OKB Hope Foundation](https://okbfoundation.org)**: live site for a nonprofit running health screenings and education in rural Ghana. Patients book screening and seminar appointments online, and visitors can volunteer, donate and see the org's impact.
-- **Swift iOS app**: native app with 9 shipped features
+- **Swift app**: app with 9 shipped features
 - **[Portfolio](https://www.wasiq.org)**: more projects and live demos
 
 ## 🛠️ Tech stack
