@@ -10,7 +10,7 @@ Full stack software engineer with 4 years of experience in health tech. At Capit
 - **[Portfolio](https://www.wasiq.org)**: more projects and live demos
 
 ## 🛠️ Tech stack
-**Languages:** Python · TypeScript · JavaScript · Swift · SQL
+**Languages:** Python · TypeScript · JavaScript · SQL
 **Frontend:** React · Redux · React Native · HTML · CSS
 **Backend:** Flask · SQLAlchemy · Node.js · Express · PostgreSQL
 **Cloud & tools:** AWS · Git · Agile/Scrum
