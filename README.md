@@ -1,70 +1,49 @@
-# Hi, I'm Wasiq 👋
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banner.svg"><img src="assets/dark/banner.svg" alt="Hi, I am Wasiq Rashid. Full stack software engineer." width="100%"></picture>
 
-Full stack software engineer with 4 years of experience in health tech. At Capital Rx (now Judi Health), I built features for an enterprise pharmacy benefits platform serving millions of members, using Python, React and PostgreSQL on AWS. I was also lead software engineer at OKB Hope Foundation, where I built the nonprofit's web platform for its mobile health outreach in rural Ghana.
+<p align="center">
+<a href="https://www.wasiq.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/portfolio.svg"><img src="assets/dark/portfolio.svg" alt="wasiq.org" height="42"></picture></a>
+<a href="https://www.wasiq.org/resume"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/resume.svg"><img src="assets/dark/resume.svg" alt="Resume" height="42"></picture></a>
+<a href="https://www.linkedin.com/in/wasiq-rashid-fsd"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/linkedin.svg"><img src="assets/dark/linkedin.svg" alt="LinkedIn" height="42"></picture></a>
+<a href="mailto:wasiqswe@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/email.svg"><img src="assets/dark/email.svg" alt="wasiqswe@gmail.com" height="42"></picture></a>
+</p>
 
-🌐 **Portfolio:** [wasiq.org](https://www.wasiq.org) · 💼 **LinkedIn:** [linkedin.com/in/wasiq-rashid-fsd](https://www.linkedin.com/in/wasiq-rashid-fsd) · 📫 **Email:** wasiqswe@gmail.com
+**4 years of experience in health tech.** At Capital Rx, I built pharmacy benefits features with Python, React, TypeScript, PostgreSQL and AWS. At OKB Hope Foundation, I built and maintained the website as the sole software engineer, supporting the nonprofit's health outreach in rural Ghana.
 
-## 🚀 Featured work
-- **[OKB Hope Foundation](https://okbfoundation.org)**: live site for a nonprofit running health screenings and education in rural Ghana. Patients book screening and seminar appointments online, and visitors can volunteer, donate and see the org's impact.
-- **Swift app**: app with 9 shipped features
-- **[Portfolio](https://www.wasiq.org)**: more projects and live demos
+### What I build with
 
-## 🛠️ Tech stack
-**Languages:** Python · TypeScript · JavaScript · SQL
-**Frontend:** React · Redux · React Native · HTML · CSS
-**Backend:** Flask · SQLAlchemy · Node.js · Express · PostgreSQL
-**Cloud & tools:** AWS · Git · Agile/Scrum
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/python.svg"><img src="assets/dark/python.svg" alt="Python" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/javascript.svg"><img src="assets/dark/javascript.svg" alt="JavaScript" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/typescript.svg"><img src="assets/dark/typescript.svg" alt="TypeScript" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/sql.svg"><img src="assets/dark/sql.svg" alt="SQL" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/flask.svg"><img src="assets/dark/flask.svg" alt="Flask" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/sqlalchemy.svg"><img src="assets/dark/sqlalchemy.svg" alt="SQLAlchemy" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/alembic.svg"><img src="assets/dark/alembic.svg" alt="Alembic" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/postgresql.svg"><img src="assets/dark/postgresql.svg" alt="PostgreSQL" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/react.svg"><img src="assets/dark/react.svg" alt="React" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/redux.svg"><img src="assets/dark/redux.svg" alt="Redux" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/html.svg"><img src="assets/dark/html.svg" alt="HTML" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/css.svg"><img src="assets/dark/css.svg" alt="CSS" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/node-js.svg"><img src="assets/dark/node-js.svg" alt="Node.js" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/express-js.svg"><img src="assets/dark/express-js.svg" alt="Express.js" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/aws-lambda.svg"><img src="assets/dark/aws-lambda.svg" alt="AWS Lambda" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/aws-s3.svg"><img src="assets/dark/aws-s3.svg" alt="AWS S3" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/aws-api-gateway.svg"><img src="assets/dark/aws-api-gateway.svg" alt="AWS API Gateway" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/aws-cloudwatch.svg"><img src="assets/dark/aws-cloudwatch.svg" alt="AWS CloudWatch" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/aws-ec2.svg"><img src="assets/dark/aws-ec2.svg" alt="AWS EC2" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/aws-amplify.svg"><img src="assets/dark/aws-amplify.svg" alt="AWS Amplify" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/aws-iam.svg"><img src="assets/dark/aws-iam.svg" alt="AWS IAM" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/git.svg"><img src="assets/dark/git.svg" alt="Git" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/dbeaver.svg"><img src="assets/dark/dbeaver.svg" alt="DBeaver" height="34"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/claude-code.svg"><img src="assets/dark/claude-code.svg" alt="Claude Code" height="34"></picture>
 
+### What coworkers say
 
+> I had the chance to work closely with Wasiq, and he is **one of the strongest developers I've collaborated with**. … His code was always well-tested and easy to read, and his code reviews helped the whole team raise its standards.
+>
+> **Dmitry Andrianov**, Senior Front End Software Engineer II at Capital Rx
 
+[Read the rest of the team's recommendations](https://www.wasiq.org/#recommendations)
 
-<!-- MARKDOWN LINKS & IMAGES -->
+### Projects
 
-[javascript-shield]: https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E
-[python-shield]: https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-[html-shield]: https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white
-[css-shield]: https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white
-[flask-shield]: https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white
-[sqlite-shield]: https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white
-[postgresql-shield]: https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white
-[react-shield]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-[react-router-shield]: https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white
-[redux-shield]: https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white
-[linkedin-shield]: https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
-[express-shield]: https://img.shields.io/badge/Express.js-404D59?style=for-the-badge
-[javascript-url]: https://www.javascript.com/
-[python-url]: https://www.python.org/
-[html-url]: https://www.w3.org/html/
-[css-url]: https://www.w3.org/Style/CSS/Overview.en.html
-[flask-url]: https://flask.palletsprojects.com/en/2.2.x/
-[express-url]: https://expressjs.com/en/4x/api.html
-[sqlite-url]: https://www.sqlite.org/index.html
-[sequelize-shield]:	https://img.shields.io/badge/sequelize-323330?style=for-the-badge&logo=sequelize&logoColor=blue
-[sequelize-url]:	https://sequelize.org/docs/v6/
-[postgresql-url]: https://www.postgresql.org/
-[react-url]: https://reactjs.org/
-[react-router-url]: https://reactrouter.com/en/main
-[redux-url]: https://redux.js.org/
-[linkedin-url]: https://www.linkedin.com/in/nguyenpeterviet/
-[resume-url]: https://docs.google.com/document/d/1rmYzQp2xzMS0VLkiW4NiRctj1AGzRbxrwonrtafD2o0/edit?usp=sharing
-[youtube-url]: https://www.youtube.com/@leetwh
-[wasiq-url]: https://www.wasiq.org
-
-
-
-
-
-<!--
-**FatalBanana1/FatalBanana1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+They're pinned right below. Pictures and the story behind each one are on [wasiq.org](https://www.wasiq.org/#projects). 🍌
